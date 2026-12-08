@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>仿真装配产线 · 分段总览</title>
+<style>
+.viz-root{
+  --surface-1:#ffffff; --surface-2:#f5f5f3; --text-primary:#191919; --text-secondary:#666666; --rule:#e2e2df;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  .viz-root{ --surface-1:#191919; --surface-2:#222222; --text-primary:#efefef; --text-secondary:#9c9c9c; --rule:#333333; color-scheme:dark; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface-1);color:var(--text-primary);
+  font:14px/1.55 -apple-system,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+main{max-width:1320px;margin:0 auto;padding:26px 24px 80px}
+h1{font-size:24px;margin:0 0 6px}
+.sub{color:var(--text-secondary);margin:0}
+.rules{margin:10px 0 0;padding-left:18px;color:var(--text-secondary)}
+.rules li{margin:2px 0}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.filters button{font:inherit;font-size:13px;padding:4px 12px;border-radius:14px;border:1px solid var(--rule);
+  background:var(--surface-1);color:var(--text-primary);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--text-primary);color:var(--surface-1);border-color:var(--text-primary)}
+table{width:100%;border-collapse:collapse;margin-top:8px}
+th{text-align:left;color:var(--text-secondary);font-weight:500;font-size:13px;border-bottom:1px solid var(--rule);padding:8px 10px}
+td{border-bottom:1px solid var(--rule);padding:10px;vertical-align:middle}
+tr.group td{background:var(--surface-2);font-weight:600;padding:8px 10px;border-bottom:none}
+tr.group td span{font-weight:400;color:var(--text-secondary);margin-left:8px;font-size:13px}
+.name{min-width:170px}
+.name .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:0}
+.name b{font-size:15px}
+.name .meta{color:var(--text-secondary);font-size:12px;margin-top:4px}
+.shot{width:34%}
+.shot img{width:100%;display:block;border-radius:6px;cursor:zoom-in;background:var(--surface-2)}
+.ph{aspect-ratio:16/9;border-radius:6px;background:var(--surface-2);display:flex;align-items:center;justify-content:center;color:var(--text-secondary);font-size:13px}
+.link a{display:inline-block;padding:6px 12px;border:1px solid var(--rule);border-radius:6px;text-decoration:none;color:var(--text-primary);white-space:nowrap}
+.link a:hover{background:var(--surface-2)}
+.link{width:72px;text-align:center}
+.plus{width:38px;height:38px;border-radius:50%;border:1px solid var(--rule);background:var(--surface-1);color:var(--text-primary);font-size:22px;line-height:1;cursor:pointer}
+.plus:hover{background:var(--surface-2)}
+.plus[aria-expanded="true"]{background:var(--text-primary);color:var(--surface-1);border-color:var(--text-primary)}
+.plus:focus-visible{outline:3px solid #257de0;outline-offset:2px}
+tr.flow td{background:var(--surface-2);padding:14px 14px 18px}
+.fhead{font-size:13px;color:var(--text-secondary);margin:0 0 6px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--text-secondary);font-size:12px;margin:0 0 10px}
+.legend i{display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:-1px;border-radius:2px}
+.story{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.card{border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:var(--surface-1)}
+.card img{width:100%;display:block;cursor:zoom-in;background:#fff;aspect-ratio:4/3;object-fit:cover}
+.card .t{padding:8px 10px}
+.card .n{font-weight:600;font-size:13px}
+.card .p{color:var(--text-secondary);font-size:12px;font-weight:400}
+.card ul{margin:4px 0 0;padding-left:18px;font-size:13px}
+.m{color:var(--text-secondary)}
+.note{color:var(--text-secondary);font-size:12px;margin-top:18px;max-width:980px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.82);display:none;align-items:center;justify-content:center;z-index:20;cursor:zoom-out}
+#lb img{max-width:94vw;max-height:92vh;border-radius:6px}
+.lead{color:var(--text-secondary);margin:-6px 0 14px;max-width:46em}
+.no{display:inline-block;min-width:30px;margin-right:8px;padding:1px 6px;border:1px solid var(--rule);border-radius:6px;font-size:13px;font-weight:600;text-align:center;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body class="viz-root">
+<main>
+  <h1>分段总览</h1>
+  <p class="lead">这些装配产线都按真实工厂的做法在仿真里搭建，每一行是一个工段，点右边的加号看产品怎么一步步装起来。每个工段左边的编号，就是报名时用的产线编号。</p>
+  <div class="filters" id="filters" role="group" aria-label="按工厂筛选"></div>
+  <table>
+    <thead><tr><th>分段</th><th>车间设计图</th><th>工段预览</th><th>装配流程</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+</main>
+<div id="lb" role="dialog" aria-label="放大查看"><img alt=""></div>
+<script src="overview.js"></script>
+<script src="flows.js"></script>
+<script>
+const D = window.OVERVIEW, rows = D.rows;
+const sceneOf = id => id.replace(/_s\d+$/, '');
+function rev(r){
+  const R = (window.REVIEW || {})[sceneOf(r.id)] || {};
+  if (!R.time) return '车间设计复审中';
+  const passed = R.line_ok === 'yes' && (R.need_confirm || '0') === '0' && R.plaus_open === '0';
+  return passed ? (R.checker_confirmed === true ? '车间设计：已通过' : R.checker_confirmed === false ? '车间设计：检查工具复核未过，复核修改中' : '车间设计：已通过（待检查工具复核）')
+       : R.line_ok === 'yes' ? '车间设计：整线评审已过，收尾中' : '车间设计：修改中';
+}
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let only = null;
+const open = new Set();
+const FL = window.FLOWS || {};
+function flowRow(r){
+  const f = FL[r.id] || {}, st = f.story || [];
+  const cards = st.map((s, k) => `<div class="card"><img loading="lazy" src="${s.img}" alt="第 ${k + 1} 步"><div class="t">
+      <div class="n">第 ${k + 1} 步 <span class="p">${esc((s.posts || []).join('、'))}</span></div>
+      <ul>${(s.labels || []).map(l => `<li>${esc(l)}</li>`).join('')}${s.more ? `<li class="m">另有 ${s.more} 件</li>` : ''}${s.screws ? `<li class="m">拧螺钉 ${s.screws} 步</li>` : ''}</ul></div></div>`).join('');
+  const ft = f.facts || {};
+  return `<tr class="flow"><td colspan="4">
+    <div class="fhead">装零件 ${ft.rigid ?? 0} 步（${ft.parts ?? 0} 件），拧螺钉 ${ft.screw ?? 0} 步（${ft.screws ?? 0} 颗）</div>
+    <div class="legend"><span><i style="background:${r.color}"></i>这一步新装的零件</span><span><i style="background:#9a9a9a"></i>本段前面已装（原色）</span><span><i style="background:#cfcfcf"></i>上游段装好送来的</span></div>
+    ${cards ? `<div class="story">${cards}</div>` : '<p class="m">装配流程示意渲染中</p>'}</td></tr>`;
+}
+function draw(){
+  const tb = document.getElementById('rows');
+  let html = '', last = null;
+  for (const r of rows){
+    if (only && r.factory_zh !== only) continue;
+    const grp = r.factory === 'car' ? '造车厂' : r.scene_zh;
+    if (grp !== last){
+      const n = rows.filter(x => (x.factory === 'car' ? '造车厂' : x.scene_zh) === grp).length;
+      const ws = rows.filter(x => (x.factory === 'car' ? '造车厂' : x.scene_zh) === grp).map(x => x.workshop);
+      html += `<tr class="group"><td colspan="4">${esc(grp)}<span>${n} 段</span></td></tr>`;
+      last = grp;
+    }
+    const title = r.factory === 'car' ? esc(r.zh) : `段 ${r.index}/${r.count}：${esc(r.zh)}`;
+    html += `<tr>
+      <td class="name">${r.no ? `<span class="no" title="产线编号">${r.no}</span>` : ''}<span class="sw" style="background:${r.color}"></span><b>${title}</b>
+        <div class="meta">${r.posts} 个工位</div>
+</td>
+      <td class="shot"><img src="plan/sec_${r.id}.svg" alt="${esc(r.zh)} 车间设计平面图"></td>
+      <td class="shot">${r.pre ? `<img src="${r.pre}" alt="${esc(r.zh)} 预览">` : '<div class="ph">预览渲染中</div>'}</td>
+      <td class="link"><button class="plus" data-id="${r.id}" aria-expanded="${open.has(r.id)}" aria-label="展开装配流程" title="展开装配流程">${open.has(r.id) ? '−' : '+'}</button></td></tr>` +
+      (open.has(r.id) ? flowRow(r) : '');
+  }
+  tb.innerHTML = html;
+  tb.querySelectorAll('.shot img, .card img').forEach(im => im.onclick = () => { const lb = document.getElementById('lb'); lb.querySelector('img').src = im.src; lb.style.display = 'flex'; });
+  tb.querySelectorAll('button.plus').forEach(b => b.onclick = () => {
+    const id = b.dataset.id;
+    open.has(id) ? open.delete(id) : open.add(id);
+    const y = b.getBoundingClientRect().top;
+    draw();
+    const nb = document.querySelector(`button.plus[data-id="${id}"]`);
+    if (nb) { scrollBy(0, nb.getBoundingClientRect().top - y); nb.focus(); }
+  });
+}
+document.getElementById('lb').onclick = e => { e.currentTarget.style.display = 'none'; };
+const facs = ['全部'].concat(D.factories.filter((f, i, a) => a.indexOf(f) === i));
+document.getElementById('filters').innerHTML = facs.map(f => `<button aria-pressed="${f === '全部'}" data-f="${esc(f)}">${esc(f)}</button>`).join('');
+document.querySelectorAll('#filters button').forEach(b => b.onclick = () => {
+  only = b.dataset.f === '全部' ? null : b.dataset.f;
+  document.querySelectorAll('#filters button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  draw();
+});
+const nf = new Set(rows.map(r => r.factory === 'car' ? 'car' : r.scene_zh)).size;
+const h0 = decodeURIComponent(location.hash.slice(1));
+if (rows.some(r => r.id === h0)) open.add(h0);
+draw();
+if (open.has(h0)) { const b = document.querySelector(`button.plus[data-id="${h0}"]`); if (b) b.closest('tr').scrollIntoView(); }
+</script>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1007" class="plan" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1007" fill="#fbfbf9"/>
+<polygon points="92.4,625.9 95.9,625.9 95.9,368.3 92.4,368.3" fill="#f3efd6" stroke="none"/>
+<polygon points="237.4,625.9 240.9,625.9 240.9,368.3 237.4,368.3" fill="#f3efd6" stroke="none"/>
+<polygon points="240.9,625.9 1541.8,625.9 1541.8,622.4 240.9,622.4" fill="#f3efd6" stroke="none"/>
+<polygon points="240.9,472.2 1541.8,472.2 1541.8,468.7 240.9,468.7" fill="#f3efd6" stroke="none"/>
+<polygon points="240.9,247.8 1004.8,247.8 1004.8,244.4 240.9,244.4" fill="#f3efd6" stroke="none"/>
+<polygon points="240.9,149.2 1004.8,149.2 1004.8,145.7 240.9,145.7" fill="#f3efd6" stroke="none"/>
+<polygon points="1114.0,398.9 1117.5,398.9 1117.5,307.2 1114.0,307.2" fill="#f3efd6" stroke="none"/>
+<polygon points="1197.8,398.9 1201.3,398.9 1201.3,307.2 1197.8,307.2" fill="#f3efd6" stroke="none"/>
+<polygon points="1039.8,307.2 1524.3,307.2 1524.3,303.7 1039.8,303.7" fill="#f3efd6" stroke="none"/>
+<polygon points="1039.8,232.1 1524.3,232.1 1524.3,228.6 1039.8,228.6" fill="#f3efd6" stroke="none"/>
+<polygon points="1039.8,154.4 1389.0,154.4 1389.0,150.9 1039.8,150.9" fill="#f3efd6" stroke="none"/>
+<polygon points="1039.8,79.3 1389.0,79.3 1389.0,75.8 1039.8,75.8" fill="#f3efd6" stroke="none"/>
+<polygon points="88.1,524.5 161.4,524.5 161.4,520.3 88.1,520.3" fill="#f3efd6" stroke="none"/>
+<polygon points="88.1,495.7 161.4,495.7 161.4,491.5 88.1,491.5" fill="#f3efd6" stroke="none"/>
+<polygon points="88.1,510.5 161.4,510.5 161.4,505.6 88.1,505.6" fill="#f3efd6" stroke="none"/>
+<polygon points="143.6,682.7 147.8,682.7 147.8,185.0 143.6,185.0" fill="#f3efd6" stroke="none"/>
+<polygon points="172.4,682.7 176.6,682.7 176.6,185.0 172.4,185.0" fill="#f3efd6" stroke="none"/>
+<polygon points="157.7,682.7 162.5,682.7 162.5,185.0 157.7,185.0" fill="#f3efd6" stroke="none"/>
+<polygon points="141.8,777.6 251.8,777.6 251.8,774.5 141.8,774.5" fill="#f3efd6" stroke="none"/>
+<polygon points="141.8,706.1 251.8,706.1 251.8,702.9 141.8,702.9" fill="#f3efd6" stroke="none"/>
+<polygon points="141.2,776.9 144.1,776.9 144.1,703.6 141.2,703.6" fill="#f3efd6" stroke="none"/>
+<polygon points="249.4,776.9 252.4,776.9 252.4,703.6 249.4,703.6" fill="#f3efd6" stroke="none"/>
+<polygon points="120.4,707.8 230.4,707.8 230.4,704.7 120.4,704.7" fill="#f3efd6" stroke="none"/>
+<polygon points="120.4,636.1 230.4,636.1 230.4,633.1 120.4,633.1" fill="#f3efd6" stroke="none"/>
+<polygon points="119.7,707.1 122.8,707.1 122.8,633.8 119.7,633.8" fill="#f3efd6" stroke="none"/>
+<polygon points="227.9,707.1 231.1,707.1 231.1,633.8 227.9,633.8" fill="#f3efd6" stroke="none"/>
+<polygon points="107.7,49.6 155.7,49.6 155.7,45.3 107.7,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="107.7,962.0 155.7,962.0 155.7,957.7 107.7,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="195.0,49.6 243.0,49.6 243.0,45.3 195.0,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="282.3,49.6 330.4,49.6 330.4,45.3 282.3,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="195.0,962.0 243.0,962.0 243.0,957.7 195.0,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="282.3,962.0 330.4,962.0 330.4,957.7 282.3,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="369.6,49.6 417.7,49.6 417.7,45.3 369.6,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="457.0,49.6 505.0,49.6 505.0,45.3 457.0,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="369.6,962.0 417.7,962.0 417.7,957.7 369.6,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="457.0,962.0 505.0,962.0 505.0,957.7 457.0,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="544.3,49.6 592.3,49.6 592.3,45.3 544.3,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="631.6,49.6 679.6,49.6 679.6,45.3 631.6,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="544.3,962.0 592.3,962.0 592.3,957.7 544.3,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="631.6,962.0 679.6,962.0 679.6,957.7 631.6,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="718.9,49.6 766.9,49.6 766.9,45.3 718.9,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="806.2,49.6 854.2,49.6 854.2,45.3 806.2,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="718.9,962.0 766.9,962.0 766.9,957.7 718.9,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="806.2,962.0 854.2,962.0 854.2,957.7 806.2,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="893.5,49.6 941.5,49.6 941.5,45.3 893.5,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="980.8,49.6 1028.8,49.6 1028.8,45.3 980.8,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="893.5,962.0 941.5,962.0 941.5,957.7 893.5,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="980.8,962.0 1028.8,962.0 1028.8,957.7 980.8,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="1068.1,49.6 1116.2,49.6 1116.2,45.3 1068.1,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="1155.4,49.6 1203.5,49.6 1203.5,45.3 1155.4,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="1068.1,962.0 1116.2,962.0 1116.2,957.7 1068.1,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="1155.4,962.0 1203.5,962.0 1203.5,957.7 1155.4,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="1242.8,49.6 1290.8,49.6 1290.8,45.3 1242.8,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="1330.1,49.6 1378.1,49.6 1378.1,45.3 1330.1,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="1242.8,962.0 1290.8,962.0 1290.8,957.7 1242.8,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="1330.1,962.0 1378.1,962.0 1378.1,957.7 1330.1,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="1417.4,49.6 1465.4,49.6 1465.4,45.3 1417.4,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="1504.7,49.6 1552.7,49.6 1552.7,45.3 1504.7,45.3" fill="#f3efd6" stroke="none"/>
+<polygon points="1417.4,962.0 1465.4,962.0 1465.4,957.7 1417.4,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="1504.7,962.0 1552.7,962.0 1552.7,957.7 1504.7,957.7" fill="#f3efd6" stroke="none"/>
+<polygon points="1550.5,942.4 1554.9,942.4 1554.9,894.4 1550.5,894.4" fill="#f3efd6" stroke="none"/>
+<polygon points="1550.5,855.1 1554.9,855.1 1554.9,807.1 1550.5,807.1" fill="#f3efd6" stroke="none"/>
+<polygon points="1550.5,767.8 1554.9,767.8 1554.9,719.8 1550.5,719.8" fill="#f3efd6" stroke="none"/>
+<polygon points="1550.5,680.5 1554.9,680.5 1554.9,632.5 1550.5,632.5" fill="#f3efd6" stroke="none"/>
+<polygon points="1550.5,593.2 1554.9,593.2 1554.9,545.1 1550.5,545.1" fill="#f3efd6" stroke="none"/>
+<polygon points="1550.5,505.8 1554.9,505.8 1554.9,457.8 1550.5,457.8" fill="#f3efd6" stroke="none"/>
+<polygon points="1550.5,418.5 1554.9,418.5 1554.9,370.5 1550.5,370.5" fill="#f3efd6" stroke="none"/>
+<polygon points="1550.5,331.2 1554.9,331.2 1554.9,283.2 1550.5,283.2" fill="#f3efd6" stroke="none"/>
+<polygon points="1550.5,243.9 1554.9,243.9 1554.9,195.9 1550.5,195.9" fill="#f3efd6" stroke="none"/>
+<polygon points="1550.5,156.6 1554.9,156.6 1554.9,108.6 1550.5,108.6" fill="#f3efd6" stroke="none"/>
+<polygon points="249.6,468.7 1520.0,468.7 1520.0,398.9 249.6,398.9" fill="#f3efd6" stroke="none"/>
+<polygon points="533.4,695.8 921.9,695.8 921.9,625.9 533.4,625.9" fill="#f3efd6" stroke="none"/>
+<polygon points="1048.5,861.6 1179.5,861.6 1179.5,791.8 1048.5,791.8" fill="#f3efd6" stroke="none"/>
+<polygon points="1258.0,861.6 1389.0,861.6 1389.0,791.8 1258.0,791.8" fill="#f3efd6" stroke="none"/>
+<polygon points="52.3,598.8 83.3,598.8 83.3,417.2 52.3,417.2" fill="#f3efd6" stroke="none"/>
+<polygon points="83.3,604.1 91.1,604.1 91.1,412.0 83.3,412.0" fill="#f3efd6" stroke="none"/>
+<polygon points="1512.6,314.5 256.9,314.5 253.6,315.2 253.6,385.7 256.9,386.4 1512.6,386.4 1516.0,385.7 1516.0,315.2" fill="none" stroke="#b5b5b0" stroke-width="1" stroke-dasharray="6 4"><title>Continuous Overhead Creform Pipe Gantry (LED 2.02 m, Rail 2.15-2.29 m)（高处结构 / 大型构件，GANTRY_CELL）</title></polygon>
+<polygon points="869.5,507.2 869.5,498.4 866.9,498.2 865.3,498.1 858.6,498.0 797.5,498.0 790.7,498.1 789.2,498.2 786.6,498.4 786.6,507.2 789.2,507.4 790.7,507.5 797.5,507.6 858.6,507.6 865.3,507.5 866.9,507.4" fill="none" stroke="#b5b5b0" stroke-width="1" stroke-dasharray="6 4"><title>Overhead LED line Andon board（高处结构 / 大型构件，ANDON_MAIN）</title></polygon>
+<polygon class="it k-marking" points="561.9,382.8 561.9,403.1 562.1,403.4 562.4,403.6 574.2,403.7 579.8,403.7 591.6,403.6 591.9,403.4 592.1,403.1 592.1,382.8 591.9,382.5 591.6,382.3 562.4,382.3 562.1,382.5" fill="#f3efd6" stroke="none" stroke-width="0"><title>Locating ESD transfer tray（CELL_ESD_TRAY，高 0.98 米）</title></polygon>
+<polygon class="it k-equipment" points="250.0,67.5 250.0,145.3 406.3,145.3 407.9,140.1 407.9,134.2 406.3,67.5" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Pick-to-light ESD kitting flow rack（KIT_FLOW1，高 1.85 米）</title></polygon>
+<polygon class="it k-equipment" points="420.3,145.3 576.6,145.3 576.6,67.5 420.3,67.5" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Pick-to-light ESD kitting flow rack（KIT_FLOW2，高 1.85 米）</title></polygon>
+<polygon class="it k-equipment" points="595.7,70.2 595.7,122.6 688.3,122.6 688.6,121.8 688.8,109.8 688.8,82.9 688.6,71.0 688.3,70.2" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>10-unit ESD mobile kitting cart（KIT_CART1，高 1.5 米）</title></polygon>
+<polygon class="it k-equipment" points="700.5,70.2 700.5,122.6 793.1,122.6 793.4,121.8 793.5,109.8 793.5,82.9 793.4,71.0 793.1,70.2" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>10-unit ESD mobile kitting cart（KIT_CART2，高 1.5 米）</title></polygon>
+<polygon class="it k-equipment" points="809.6,72.7 809.6,118.3 885.7,118.3 885.9,117.4 885.9,73.6 885.7,72.7" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Mobile 2-tier vertical ESD lid cart（LID_CART1，高 1.33 米）</title></polygon>
+<polygon class="it k-equipment" points="901.4,68.8 900.5,68.9 900.1,89.0 900.1,95.8 900.2,105.4 900.5,118.6 902.2,119.4 993.9,119.4 995.7,118.6 996.1,95.8 996.1,89.0 995.7,68.9 994.8,68.8" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Fire-rated Li-ion battery storage &amp; quarantine cabinet（STO_BATT，高 3.6 米）</title></polygon>
+<polygon class="it k-equipment" points="1000.6,92.3 1000.6,94.4 1000.9,114.7 1011.6,115.2 1028.6,115.2 1039.3,114.7 1039.6,94.4 1039.6,92.3 1039.3,71.9 1000.9,71.9" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Fire-rated Li-ion battery storage &amp; quarantine cabinet（BATT_SAND，高 0.63 米）</title></polygon>
+<polygon class="it k-equipment" points="1390.2,400.2 1390.2,471.8 1390.3,471.9 1410.6,472.6 1485.3,472.6 1496.8,471.9 1497.1,471.0 1497.1,401.0 1496.8,400.1 1485.3,399.4 1410.6,399.4 1390.3,400.1" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Mobile 2-tier ventilated ESD aging rack（AGE_CART1，高 1.84 米）</title></polygon>
+<polygon class="it k-equipment" points="1324.7,697.1 1324.7,768.7 1324.8,768.7 1345.1,769.4 1419.8,769.4 1431.3,768.7 1431.6,767.9 1431.6,697.8 1431.3,697.0 1419.8,696.3 1345.1,696.3 1324.8,697.0" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Mobile 2-tier ventilated ESD aging rack（AGE_CART2，高 1.84 米）</title></polygon>
+<polygon class="it k-equipment" points="1398.2,68.4 1398.2,105.1 1430.5,106.0 1442.7,106.0 1523.9,105.1 1523.9,68.4" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Electrical &amp; CDA Utility Drop Panel (Simplified Boundary)（UTIL_PANEL，高 3.6 米）</title></polygon>
+<polygon class="it k-equipment" points="1428.7,202.5 1523.9,202.5 1523.9,171.8 1428.7,171.8" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Fire Extinguisher &amp; First-Aid Safety Point（SAFETY_PT，高 1.69 米）</title></polygon>
+<polygon class="it k-equipment" points="136.3,141.6 136.3,232.7 162.5,232.8 201.3,232.8 227.5,232.7 227.5,141.6" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Automated keyboard screwdriving cell（AUTOSCREW，高 1.79 米）</title></polygon>
+<polygon class="it k-equipment" points="354.7,312.3 354.7,380.7 354.8,380.9 354.9,381.0 355.1,381.1 367.1,382.3 395.7,382.3 484.6,381.1 484.8,381.0 484.9,380.9 485.0,380.7 485.0,312.3 484.9,312.1 484.8,312.0 484.6,311.9 355.1,311.9 354.9,312.0 354.8,312.1" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Assembly/test ESD workbench（BENCH_SUB，高 2.12 米）</title></polygon>
+<polygon class="it k-equipment" points="511.9,312.3 511.9,380.7 512.0,380.9 512.0,381.0 512.2,381.1 641.8,381.1 642.0,381.0 642.1,380.9 642.1,380.7 642.1,312.3 642.1,312.1 642.0,312.0 641.8,311.9 512.2,311.9 512.0,312.0 512.0,312.1" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Assembly/test ESD workbench（BENCH_A1，高 2.12 米）</title></polygon>
+<polygon class="it k-equipment" points="670.7,318.0 671.1,373.4 673.0,377.9 673.2,377.9 795.1,377.9 795.4,377.9 797.3,373.4 797.6,318.0 797.6,313.1 796.7,312.5 671.7,312.5 670.7,313.1" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Assembly/test ESD workbench（BENCH_A2，高 2.12 米）</title></polygon>
+<polygon class="it k-equipment" points="826.2,312.3 826.2,380.7 826.3,380.9 826.4,381.0 826.5,381.1 956.1,381.1 956.3,381.0 956.4,380.9 956.5,380.7 956.5,312.3 956.4,312.1 956.3,312.0 956.1,311.9 826.5,311.9 826.4,312.0 826.3,312.1" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Assembly/test ESD workbench（BENCH_A3，高 2.12 米）</title></polygon>
+<polygon class="it k-equipment" points="983.4,312.3 983.4,380.7 983.4,380.9 983.5,381.0 983.7,381.1 1113.3,381.1 1113.4,381.0 1113.5,380.9 1113.6,380.7 1113.6,312.3 1113.5,312.1 1113.4,312.0 1113.3,311.9 983.7,311.9 983.5,312.0 983.4,312.1" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Assembly/test ESD workbench（BENCH_T1，高 2.12 米）</title></polygon>
+<polygon class="it k-equipment" points="1201.6,312.3 1201.6,380.7 1201.7,380.9 1201.8,381.0 1202.0,381.1 1331.5,381.1 1331.7,381.0 1331.8,380.9 1331.9,380.7 1331.9,312.3 1331.8,312.1 1331.7,312.0 1331.5,311.9 1202.0,311.9 1201.8,312.0 1201.7,312.1" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Assembly/test ESD workbench（BENCH_T2，高 2.12 米）</title></polygon>
+<polygon class="it k-equipment" points="1345.6,311.8 1345.6,381.2 1350.0,381.7 1350.3,381.7 1431.9,381.5 1432.4,381.2 1432.4,311.8" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Enclosed AI acoustic/camera/display dark-box booth（DARKBOX，高 1.85 米）</title></polygon>
+<polygon class="it k-equipment" points="1447.0,317.2 1447.0,371.5 1518.7,371.5 1518.9,370.6 1519.1,358.3 1519.1,330.4 1518.9,318.0 1518.7,317.2" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>10-unit ESD mobile kitting cart（T2_RETURN，高 1.33 米）</title></polygon>
+<polygon class="it k-equipment" points="381.8,256.1 381.8,301.6 457.9,301.6 458.1,300.8 458.1,256.9 457.9,256.1" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Mobile 2-tier vertical ESD lid cart（LID_CART2，高 1.33 米）</title></polygon>
+<polygon class="it k-equipment" points="442.9,607.0 442.9,659.5 535.5,659.5 535.8,658.7 536.0,646.8 536.0,619.9 535.8,607.9 535.5,607.0" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>10-unit ESD mobile kitting cart（KIT_CART3，高 1.5 米）</title></polygon>
+<polygon class="it k-equipment" points="1079.5,773.9 1235.8,773.9 1235.8,722.4 1079.5,722.4" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Pick-to-light ESD kitting flow rack（KIT_FLOW3，高 1.85 米）</title></polygon>
+<polygon class="it k-equipment" points="822.7,607.0 822.7,659.5 915.3,659.5 915.6,658.7 915.8,646.8 915.8,619.9 915.6,607.9 915.3,607.0" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>10-unit ESD mobile kitting cart（KIT_CART4，高 1.5 米）</title></polygon>
+<polygon class="it k-equipment" points="250.0,939.1 388.9,939.1 388.9,898.1 388.5,897.6 386.4,896.9 381.5,896.4 354.6,896.3 252.8,896.3 251.9,896.7 251.5,896.9 250.4,897.6 250.0,898.1" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>EPA personnel ESD verification gate（ESD_LOCKER，高 1.9 米）</title></polygon>
+<polygon class="it k-equipment" points="407.2,935.4 450.0,935.4 450.0,892.6 407.2,892.6" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>EPA personnel ESD verification gate（ESD_TESTER，高 1.42 米）</title></polygon>
+<polygon class="it k-equipment" points="689.8,696.1 534.1,696.1 533.9,696.2 533.8,696.3 533.7,696.4 533.6,708.1 533.6,739.2 533.7,764.9 533.8,765.1 533.9,765.2 534.1,765.3 689.8,765.3 690.0,765.2 690.1,765.1 690.2,764.9 690.2,696.4 690.1,696.3 690.0,696.2" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Packing ESD workbench（BENCH_PACK，高 2.12 米）</title></polygon>
+<polygon class="it k-equipment" points="730.2,773.9 807.9,773.9 807.9,696.2 730.2,696.2" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Cobot external cosmetic/label AOI cell（COBOT_AOI，高 1.57 米）</title></polygon>
+<polygon class="it k-equipment" points="1233.1,386.2 1233.1,436.1 1300.5,436.1 1300.6,435.2 1300.8,423.9 1300.8,398.4 1300.6,387.0 1300.5,386.2" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>10-unit ESD mobile kitting cart（PASS_CART，高 1.35 米）</title></polygon>
+<polygon class="it k-equipment" points="469.2,814.8 469.2,869.2 571.3,869.2 571.6,868.3 571.8,856.0 571.8,828.0 571.6,815.7 571.3,814.8" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>10-unit ESD mobile kitting cart（PACK_BIN，高 1.42 米）</title></polygon>
+<polygon class="it k-equipment" points="478.1,929.7 579.9,929.7 579.9,885.2 478.1,885.2" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Segregated ESD &amp; Corrugated Waste Bins（WASTE_BIN，高 0.83 米）</title></polygon>
+<polygon class="it k-equipment" points="1048.8,862.3 1048.8,930.8 1048.9,931.0 1049.0,931.1 1049.2,931.1 1178.8,931.1 1178.9,931.1 1179.0,931.0 1179.1,930.8 1179.1,862.3 1179.0,862.2 1178.9,862.1 1178.8,862.0 1049.2,862.0 1049.0,862.1 1048.9,862.2" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Assembly/test ESD workbench（QA_BENCH，高 2.12 米）</title></polygon>
+<polygon class="it k-equipment" points="1403.3,635.9 1403.3,681.4 1479.4,681.4 1479.6,680.6 1479.8,670.2 1479.8,647.1 1479.6,636.7 1479.4,635.9" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>10-unit ESD mobile kitting cart（RWK_HOLD，高 1.43 米）</title></polygon>
+<polygon class="it k-equipment" points="1258.4,862.3 1258.4,930.8 1258.5,931.0 1258.6,931.1 1258.7,931.1 1388.3,931.1 1388.5,931.1 1388.6,931.0 1388.7,930.8 1388.7,862.3 1388.6,862.2 1388.5,862.1 1388.3,862.0 1258.7,862.0 1258.6,862.1 1258.5,862.2" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Assembly/test ESD workbench（BENCH_RWK，高 2.12 米）</title></polygon>
+<polygon class="it k-equipment" points="1412.1,871.6 1412.1,917.2 1488.1,917.2 1488.4,916.3 1488.5,905.9 1488.5,882.9 1488.4,872.5 1488.1,871.6" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>10-unit ESD mobile kitting cart（RWK_CART，高 1.33 米）</title></polygon>
+<polygon class="it k-equipment" points="111.9,243.7 111.9,318.3 114.5,318.5 205.7,318.5 208.3,318.3 208.5,317.3 208.5,244.7 208.3,243.7 205.7,243.6 114.5,243.6" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Upper-Floor Freight-Lift AGV / 7-Tier Tote Cart Waiting Bay (4 trips/hr, 15 min, F252)（TOTE_WAIT，高 1.76 米）</title></polygon>
+<polygon class="it k-equipment" points="214.1,841.6 214.1,778.7 212.3,778.0 111.4,778.0 109.6,778.7 109.6,841.6 111.4,842.3 212.3,842.3" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Active Wheeled Finished-Carton Cart at CONV-PACK Discharge (12 UN 3481 cartons)（CARTON_CART1，高 1.34 米）</title></polygon>
+<polygon class="it k-equipment" points="227.6,763.0 227.6,700.1 225.8,699.4 124.9,699.4 123.2,700.1 123.2,763.0 124.9,763.7 225.8,763.7" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Staged Wheeled Finished-Carton Cart for Freight-Lift Handover (2 carts/hr)（CARTON_CART2，高 1.34 米）</title></polygon>
+<polygon class="it k-equipment" points="993.4,342.4 632.1,342.4 561.3,382.0 561.2,385.1 561.2,400.8 561.3,404.0 561.9,404.0 1063.6,404.0 1064.2,404.0 1064.3,400.8 1064.3,385.1 1064.2,382.0" fill="#e6e6e2" stroke="#9b9b96" stroke-width="0.8"><title>Front mini-roller transfer rail（CELL_PASS_RAIL，高 0.96 米）</title></polygon>
+<polygon class="it k-conveyor" points="531.3,702.9 250.7,702.9 250.4,703.1 250.0,703.3 249.6,706.6 249.6,740.8 250.0,744.0 250.4,744.3 250.7,744.5 531.3,744.5 531.7,744.3 532.0,744.0 532.5,740.8 532.5,706.6 532.0,703.3 531.7,703.1" fill="#dbe6ee" stroke="#7f97a8" stroke-width="0.8"><title>Outbound packing ESD belt conveyor（CONV_PACK，高 1.63 米）</title></polygon>
+<polygon class="it k-stock" points="479.2,448.7 522.9,448.7 522.9,417.2 479.2,417.2" fill="#d9a35a" stroke="#9c6c2c" stroke-width="0.6"><title>配料车（13 件，预先备好）（A1_CYCLE_KIT，高 0.88 米）</title></polygon>
+<polygon class="it k-stock" points="322.9,433.8 357.9,433.8 357.9,405.9 322.9,405.9" fill="#d9a35a" stroke="#9c6c2c" stroke-width="0.6"><title>配料车（5 件，预先备好）（SUB_CYCLE_KIT，高 0.88 米）</title></polygon>
+<polygon class="it k-stock" points="782.6,447.8 820.2,447.8 820.2,418.1 782.6,418.1" fill="#d9a35a" stroke="#9c6c2c" stroke-width="0.6"><title>配料车（8 件，预先备好）（A2_CYCLE_KIT，高 0.88 米）</title></polygon>
+<polygon class="it k-stock" points="630.3,448.7 660.0,448.7 660.0,424.2 630.3,424.2" fill="#d9a35a" stroke="#9c6c2c" stroke-width="0.6"><title>料架（2 件，预先备好）（BENCH-A1-PCB-TRAY，高 0.88 米）</title></polygon>
+<polygon class="it k-stock" points="643.4,490.6 685.3,490.6 685.3,464.4 643.4,464.4" fill="#d9a35a" stroke="#9c6c2c" stroke-width="0.6"><title>承接架（8 件，准时配送）（A2_DISPLAY_CART_RECEIPT，高 0.89 米）</title></polygon>
+<polygon class="it k-stock" points="815.4,488.8 845.1,488.8 845.1,464.4 815.4,464.4" fill="#d9a35a" stroke="#9c6c2c" stroke-width="0.6"><title>料箱（3 件，预先备好）（BENCH-A3-BINS，高 0.88 米）</title></polygon>
+<polygon class="it k-stock" points="963.8,455.2 1000.5,455.2 1000.5,429.9 963.8,429.9" fill="#d9a35a" stroke="#9c6c2c" stroke-width="0.6"><title>料架（6 件，预先备好）（BENCH-T1-BATTERY-TRAY，高 0.88 米）</title></polygon>
+<polygon class="it k-stock" points="512.4,680.0 563.0,680.0 563.0,643.4 512.4,643.4" fill="#d9a35a" stroke="#9c6c2c" stroke-width="0.6"><title>配料车（19 件，预先备好）（PACK_CUSTOMER_CYCLE_KIT，高 0.86 米）</title></polygon>
+<polygon class="it k-seat" points="563.9,370.0 590.1,370.0 590.1,350.0 563.9,350.0" fill="#6fbf8f" stroke="#2f7a4f" stroke-width="0.8"><title>承接座（BENCH-A1-BASE-SEAT，高 0 米）</title></polygon>
+<polygon class="it k-seat" points="643.4,490.6 685.3,490.6 685.3,464.4 643.4,464.4" fill="#6fbf8f" stroke="#2f7a4f" stroke-width="0.8"><title>承接座（A2_DISPLAY_CART_RECEIPT，高 0 米）</title></polygon>
+<polygon class="it k-seat" points="480.1,273.2 516.8,273.2 516.8,245.2 480.1,245.2" fill="#6fbf8f" stroke="#2f7a4f" stroke-width="0.8"><title>承接座（INBOUND-BASE-BUFFER，高 0 米）</title></polygon>
+<polygon class="it k-seat" points="751.2,925.4 856.8,925.4 856.8,824.1 751.2,824.1" fill="#6fbf8f" stroke="#2f7a4f" stroke-width="0.8"><title>承接座（DEMO_RECEIPT_BENCH，高 0 米）</title></polygon>
+<polygon class="it k-seat" points="208.3,735.2 242.8,735.2 242.8,712.2 208.3,712.2" fill="#6fbf8f" stroke="#2f7a4f" stroke-width="0.8"><title>承接座（SHIP_CART_DispatchSeat，高 0 米）</title></polygon>
+<polygon class="it k-seat" points="359.6,492.3 401.5,492.3 401.5,466.1 359.6,466.1" fill="#6fbf8f" stroke="#2f7a4f" stroke-width="0.8"><title>承接座（SUB_DISPLAY_CART_LOAD，高 0 米）</title></polygon>
+<polygon class="it k-assist" points="780.0,352.7 810.6,352.7 810.6,346.6 780.0,346.6" fill="#8f7cc4" stroke="#5a4a8a" stroke-width="0.8"><title>fixture（A2_hinge_mating_support_fixture，高 0 米）</title></polygon>
+<polygon class="it k-fixture" points="719.3,372.0 749.0,372.0 749.0,346.3 719.3,346.3" fill="#3b4a5a" stroke="#1f2a36" stroke-width="1.0"><title>定位夹具（A2_fixture，高 1.003 米）</title></polygon>
+<polygon class="it k-fixture" points="249.6,740.8 532.5,740.8 532.5,706.6 249.6,706.6" fill="#3b4a5a" stroke="#1f2a36" stroke-width="1.0"><title>belt_seat（PACK_EXIT_fixture，高 0.921 米）</title></polygon>
+<polygon points="88.2,961.4 105.4,961.4 105.4,948.7 88.2,948.7" fill="#4a4a48" stroke="none"/>
+<polygon points="88.2,58.6 105.4,58.6 105.4,45.9 88.2,45.9" fill="#4a4a48" stroke="none"/>
+<polygon points="498.6,961.4 515.7,961.4 515.7,948.7 498.6,948.7" fill="#4a4a48" stroke="none"/>
+<polygon points="498.6,58.6 515.7,58.6 515.7,45.9 498.6,45.9" fill="#4a4a48" stroke="none"/>
+<polygon points="1022.5,961.4 1039.6,961.4 1039.6,948.7 1022.5,948.7" fill="#4a4a48" stroke="none"/>
+<polygon points="1022.5,58.6 1039.6,58.6 1039.6,45.9 1022.5,45.9" fill="#4a4a48" stroke="none"/>
+<polygon points="1537.6,961.4 1554.7,961.4 1554.7,948.7 1537.6,948.7" fill="#4a4a48" stroke="none"/>
+<polygon points="1537.6,58.6 1554.7,58.6 1554.7,45.9 1537.6,45.9" fill="#4a4a48" stroke="none"/>
+<polygon points="78.0,962.0 87.6,962.0 87.6,931.5 78.0,931.5" fill="#4a4a48" stroke="none"/>
+<polygon points="78.0,835.4 87.6,835.4 87.6,604.1 78.0,604.1" fill="#4a4a48" stroke="none"/>
+<polygon points="78.0,412.0 87.6,412.0 87.6,45.3 78.0,45.3" fill="#4a4a48" stroke="none"/>
+<polygon points="78.0,931.5 87.6,931.5 87.6,835.4 78.0,835.4" fill="#4a4a48" stroke="none"/>
+<polygon points="83.7,932.4 88.9,932.4 88.9,928.9 83.7,928.9" fill="#4a4a48" stroke="none"/>
+<polygon points="83.7,838.1 88.9,838.1 88.9,834.6 83.7,834.6" fill="#4a4a48" stroke="none"/>
+<polygon points="78.0,604.1 87.6,604.1 87.6,412.0 78.0,412.0" fill="#4a4a48" stroke="none"/>
+<polygon points="45.3,604.1 50.5,604.1 50.5,412.0 45.3,412.0" fill="#4a4a48" stroke="none"/>
+<polygon points="88.1,383.0 91.6,383.0 91.6,378.1 88.1,378.1" fill="#4a4a48" stroke="none"/>
+<polygon points="1078.0,203.5 1080.1,203.5 1080.1,201.4 1078.0,201.4" fill="#4a4a48" stroke="none"/>
+<polygon points="1322.5,203.5 1324.6,203.5 1324.6,201.4 1322.5,201.4" fill="#4a4a48" stroke="none"/>
+<rect x="45.3" y="45.3" width="1509.4" height="916.8" fill="none" stroke="#4a4a48" stroke-width="4"/>
+<polygon class="post" data-post="SUB" data-sec="laptop_s1" points="396.7,377.5 443.0,377.5 443.0,340.8 396.7,340.8" fill="#257de0" fill-opacity="0.1" stroke="#257de0" stroke-width="2"><title>SUB 预装工位（键盘锁付+屏幕lid_prep预装S017-S021）：其他分段的工位</title></polygon>
+<polygon class="post" data-post="A1" data-sec="laptop_s1" points="550.8,378.4 603.2,378.4 603.2,340.0 550.8,340.0" fill="#257de0" fill-opacity="0.1" stroke="#257de0" stroke-width="2"><title>A1 底壳装配1（扬声器、主板与亚克力螺钉导向板S001-S014）：其他分段的工位</title></polygon>
+<polygon class="post" data-post="A2" data-sec="laptop_s1" points="682.7,383.0 785.7,383.0 785.7,309.9 682.7,309.9" fill="#257de0" fill-opacity="0.1" stroke="#257de0" stroke-width="2"><title>A2 底壳装配2（音频、双层滑台0.30m槽屏轴合装S022-S026、eDP与音频线）：其他分段的工位</title></polygon>
+<polygon class="post" data-post="A3" data-sec="laptop_s1" points="865.1,378.4 917.5,378.4 917.5,340.0 865.1,340.0" fill="#257de0" fill-opacity="0.1" stroke="#257de0" stroke-width="2"><title>A3 线缆与模块（摄像头、I-PEX同轴与螺钉S030-S034、内存与指纹排线）：其他分段的工位</title></polygon>
+<polygon class="post" data-post="T1" data-sec="laptop_s1" points="1023.2,378.4 1073.8,378.4 1073.8,340.0 1023.2,340.0" fill="#257de0" fill-opacity="0.1" stroke="#257de0" stroke-width="2"><title>T1 后置电池安装与3螺钉(S035-S038)、通电(S039)、EC自检与老化上架：其他分段的工位</title></polygon>
+<polygon class="post" data-post="T2" data-sec="" points="1249.4,372.1 1284.1,372.1 1284.1,346.2 1249.4,346.2" fill="#9a9a9a" fill-opacity="0.04" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="4 3"><title>T2 暗箱/VST终测、自动贴标、开盖检与运输模式：检测、老化、返修（不在装配分段内）</title></polygon>
+<polygon class="post" data-post="QC_plus_PACK" data-sec="" points="559.5,769.6 664.3,769.6 664.3,664.8 559.5,664.8" fill="#9a9a9a" fill-opacity="0.04" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="4 3"><title>QC_plus_PACK ：包装、成品与发货（不在装配分段内）</title></polygon>
+<polygon class="post" data-post="QA_RWK" data-sec="" points="1271.1,935.5 1375.9,935.5 1375.9,830.7 1271.1,830.7" fill="#9a9a9a" fill-opacity="0.04" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="4 3"><title>QA_RWK 本层QA抽检与1.5%返修（含CCD与1.8V夹具；1F来料检不在本层）：检测、老化、返修（不在装配分段内）</title></polygon>
+<polygon class="post" data-post="MAT" data-sec="" points="213.3,158.8 318.0,158.8 318.0,54.0 213.3,54.0" fill="#9a9a9a" fill-opacity="0.04" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="4 3"><title>MAT 本层货梯交接、齐套分拣与成品推车集结（间接）：收料、备料与仓储（不在装配分段内）</title></polygon>
+<polygon class="post" data-post="INBOUND" data-sec="" points="86.8,333.4 191.5,333.4 191.5,228.6 86.8,228.6" fill="#9a9a9a" fill-opacity="0.04" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="4 3"><title>INBOUND ：收料、备料与仓储（不在装配分段内）</title></polygon>
+<polygon class="post" data-post="AUTOSCREW" data-sec="" points="243.0,409.8 347.8,409.8 347.8,305.0 243.0,305.0" fill="#9a9a9a" fill-opacity="0.04" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="4 3"><title>AUTOSCREW ：分装台与取料点（零件在这里预装或取用，产品不经过）</title></polygon>
+<polygon class="post" data-post="AGE" data-sec="" points="1076.4,226.1 1182.1,226.1 1182.1,157.0 1076.4,157.0" fill="#9a9a9a" fill-opacity="0.04" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="4 3"><title>AGE ：检测、老化、返修（不在装配分段内）</title></polygon>
+<polygon class="post" data-post="DARKBOX" data-sec="" points="1382.7,368.3 1409.3,368.3 1409.3,348.1 1382.7,348.1" fill="#9a9a9a" fill-opacity="0.04" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="4 3"><title>DARKBOX ：检测、老化、返修（不在装配分段内）</title></polygon>
+<polygon class="post" data-post="AOI" data-sec="" points="715.0,784.4 819.7,784.4 819.7,679.6 715.0,679.6" fill="#9a9a9a" fill-opacity="0.04" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="4 3"><title>AOI ：检测、老化、返修（不在装配分段内）</title></polygon>
+<polygon class="post" data-post="QC_PREP" data-sec="" points="598.7,726.6 625.1,726.6 625.1,707.2 598.7,707.2" fill="#9a9a9a" fill-opacity="0.04" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="4 3"><title>QC_PREP ：包装、成品与发货（不在装配分段内）</title></polygon>
+<polygon class="post" data-post="QA_AUDIT" data-sec="" points="1061.6,935.5 1166.4,935.5 1166.4,830.7 1061.6,830.7" fill="#9a9a9a" fill-opacity="0.04" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="4 3"><title>QA_AUDIT ：检测、老化、返修（不在装配分段内）</title></polygon>
+<polygon class="post" data-post="RWK_HOLD" data-sec="" points="1370.4,711.0 1475.1,711.0 1475.1,606.3 1370.4,606.3" fill="#9a9a9a" fill-opacity="0.04" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="4 3"><title>RWK_HOLD ：缓冲位（产品在这里排队等待）</title></polygon>
+<polygon class="post" data-post="PACK_SCALE" data-sec="" points="503.7,776.1 608.4,776.1 608.4,671.3 503.7,671.3" fill="#9a9a9a" fill-opacity="0.04" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="4 3"><title>PACK_SCALE ：包装、成品与发货（不在装配分段内）</title></polygon>
+<polygon class="post" data-post="PACK_EXIT" data-sec="" points="249.6,740.8 532.5,740.8 532.5,706.6 249.6,706.6" fill="#9a9a9a" fill-opacity="0.04" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="4 3"><title>PACK_EXIT ：包装、成品与发货（不在装配分段内）</title></polygon>
+<polygon class="post" data-post="SHIP_CART" data-sec="" points="173.2,776.1 278.0,776.1 278.0,671.3 173.2,671.3" fill="#9a9a9a" fill-opacity="0.04" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="4 3"><title>SHIP_CART ：包装、成品与发货（不在装配分段内）</title></polygon>
+<line class="flow" data-sec="laptop_s1" x1="577.0" y1="359.2" x2="734.2" y2="346.4" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+<line class="flow" data-sec="laptop_s1" x1="577.0" y1="359.2" x2="734.2" y2="346.4" stroke="#257de0" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"><title>段 1：第 1 站 → 第 2 站</title></line>
+<line class="flow" data-sec="laptop_s1" x1="734.2" y1="346.4" x2="891.3" y2="359.2" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+<line class="flow" data-sec="laptop_s1" x1="734.2" y1="346.4" x2="891.3" y2="359.2" stroke="#257de0" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"><title>段 1：第 2 站 → 第 3 站</title></line>
+<line class="flow" data-sec="laptop_s1" x1="891.3" y1="359.2" x2="1048.5" y2="359.2" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+<line class="flow" data-sec="laptop_s1" x1="891.3" y1="359.2" x2="1048.5" y2="359.2" stroke="#257de0" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"><title>段 1：第 3 站 → 第 4 站</title></line>
+<g class="flow" data-sec="laptop_s1"><circle cx="577.0" cy="359.2" r="9" fill="#257de0" stroke="#ffffff" stroke-width="2"/><text x="577.0" y="363.2" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text></g>
+<g class="flow" data-sec="laptop_s1"><circle cx="734.2" cy="346.4" r="9" fill="#257de0" stroke="#ffffff" stroke-width="2"/><text x="734.2" y="350.4" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text></g>
+<g class="flow" data-sec="laptop_s1"><circle cx="891.3" cy="359.2" r="9" fill="#257de0" stroke="#ffffff" stroke-width="2"/><text x="891.3" y="363.2" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text></g>
+<g class="flow" data-sec="laptop_s1"><circle cx="1048.5" cy="359.2" r="9" fill="#257de0" stroke="#ffffff" stroke-width="2"/><text x="1048.5" y="363.2" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text></g>
+<polyline class="route" data-sec="laptop_s1" points="577.0,350.0 577.0,366.6 589.2,383.2 618.0,383.2 646.9,383.2 675.7,383.2 704.5,383.2 733.3,383.2 734.2,355.2 733.3,376.2 752.5,385.8 780.4,385.8 809.3,385.8 838.1,385.8 866.9,385.8 890.5,380.6 891.3,352.6 891.3,369.2 902.7,385.8 931.5,385.8 960.3,385.8 989.1,385.8 1017.9,385.8 1046.7,385.8 1048.5,359.6" fill="none" stroke="#257de0" stroke-width="1.6" stroke-dasharray="5 4" stroke-linejoin="round" opacity="0.8" style="display:none"><title>段 1 产品实际走过的轨迹（含载具绕行、翻转、去分装台）</title></polyline>
+<g class="park"><circle cx="269.7" cy="460.0" r="5" fill="#ffffff" stroke="#6b55b0" stroke-width="2"/><title>载具停车位 compact_base_amr（under_ride_amr）</title></g>
+<g class="park"><circle cx="149.2" cy="732.9" r="5" fill="#ffffff" stroke="#6b55b0" stroke-width="2"/><title>载具停车位 LID-CART2（platform_cart）</title></g>
+<g class="park"><circle cx="983.0" cy="735.0" r="5" fill="#ffffff" stroke="#6b55b0" stroke-width="2"/><title>载具停车位 CARTON-CART1（platform_cart）</title></g>
+<g class="park"><circle cx="1114.0" cy="687.9" r="5" fill="#ffffff" stroke="#6b55b0" stroke-width="2"/><title>载具停车位 CARTON-CART2（platform_cart）</title></g>
+<text class="plabel" data-post="SUB" x="419.8" y="336.8" font-size="13.3" font-weight="700" fill="#257de0" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">SUB</text>
+<text class="plabel" data-post="A1" x="577.0" y="336.0" font-size="13.3" font-weight="700" fill="#257de0" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">A1</text>
+<text class="plabel" data-post="A2" x="734.2" y="305.9" font-size="13.3" font-weight="700" fill="#257de0" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">A2</text>
+<text class="plabel" data-post="A3" x="891.3" y="336.0" font-size="13.3" font-weight="700" fill="#257de0" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">A3</text>
+<text class="plabel" data-post="T1" x="1048.5" y="336.0" font-size="13.3" font-weight="700" fill="#257de0" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">T1</text>
+<text class="plabel" data-post="T2" x="1266.8" y="342.2" font-size="13.3" font-weight="700" fill="#6a6a6a" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">T2</text>
+<text class="plabel" data-post="QC_plus_PACK" x="611.9" y="660.8" font-size="13.3" font-weight="700" fill="#6a6a6a" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">QC_plus_PACK</text>
+<text class="plabel" data-post="QA_RWK" x="1323.5" y="826.7" font-size="13.3" font-weight="700" fill="#6a6a6a" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">QA_RWK</text>
+<text class="plabel" data-post="MAT" x="265.7" y="50.0" font-size="13.3" font-weight="700" fill="#6a6a6a" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">MAT</text>
+<text class="plabel" data-post="INBOUND" x="139.1" y="224.6" font-size="13.3" font-weight="700" fill="#6a6a6a" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">INBOUND</text>
+<text class="plabel" data-post="AUTOSCREW" x="295.4" y="301.0" font-size="13.3" font-weight="700" fill="#6a6a6a" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">AUTOSCREW</text>
+<text class="plabel" data-post="AGE" x="1129.3" y="153.0" font-size="13.3" font-weight="700" fill="#6a6a6a" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">AGE</text>
+<text class="plabel" data-post="DARKBOX" x="1396.0" y="344.1" font-size="13.3" font-weight="700" fill="#6a6a6a" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">DARKBOX</text>
+<text class="plabel" data-post="AOI" x="767.3" y="675.6" font-size="13.3" font-weight="700" fill="#6a6a6a" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">AOI</text>
+<text class="plabel" data-post="QC_PREP" x="611.9" y="703.2" font-size="13.3" font-weight="700" fill="#6a6a6a" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">QC_PREP</text>
+<text class="plabel" data-post="QA_AUDIT" x="1114.0" y="826.7" font-size="13.3" font-weight="700" fill="#6a6a6a" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">QA_AUDIT</text>
+<text class="plabel" data-post="RWK_HOLD" x="1422.7" y="602.3" font-size="13.3" font-weight="700" fill="#6a6a6a" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">RWK_HOLD</text>
+<text class="plabel" data-post="PACK_SCALE" x="556.1" y="667.3" font-size="13.3" font-weight="700" fill="#6a6a6a" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">PACK_SCALE</text>
+<text class="plabel" data-post="PACK_EXIT" x="391.0" y="702.6" font-size="13.3" font-weight="700" fill="#6a6a6a" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">PACK_EXIT</text>
+<text class="plabel" data-post="SHIP_CART" x="225.6" y="667.3" font-size="13.3" font-weight="700" fill="#6a6a6a" text-anchor="middle" paint-order="stroke" stroke="#fbfbf9" stroke-width="3">SHIP_CART</text>
+<g transform="translate(20,983)"><rect x="0" y="0" width="174.6" height="6" fill="#4a4a48"/><text x="180.6" y="7" font-size="12" fill="#4a4a48">2 米</text></g>
+</svg>
